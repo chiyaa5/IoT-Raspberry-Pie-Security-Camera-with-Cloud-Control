@@ -43,6 +43,8 @@ A motion-triggered smart security camera system built on Raspberry Pi that detec
 | Shutter Status LED + $220\Omega$ Resistor | `Anode` / `Cathode` | `GP15` / `GND.5` | Visual capture indicator |
 
 ---
+## Wokwi Simulation
+https://chiyaa5.github.io/IoT-Raspberry-Pie-Security-Camera-with-Cloud-Control/
 
 ## Repository Structure
 
